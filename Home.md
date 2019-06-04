@@ -36,5 +36,5 @@ git fetch blackbaud
 git checkout <branch that was approved>
 git push
 ```
-3. ??? 
+3. Open up a pull request in https://github.com/microsoft/spring-data-cosmosdb 
 4. Profit
