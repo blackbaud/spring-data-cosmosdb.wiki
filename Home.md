@@ -25,15 +25,16 @@ origin	git@github.com:microsoft/spring-data-cosmosdb.git (push)
 
 2. Implement your changes! You can follow [Microsoft's guide](https://github.com/microsoft/spring-data-cosmosdb/blob/master/HowToContribute.md) to get your local environment ready to build from source. In order to be able to run integration tests, follow the steps outlined [here](https://github.com/blackbaud/spring-data-cosmosdb/pull/1#issue-284694895).
 
-3. Raise a PR in the fork to solicit internal feedback. You can tag the @blackbaud/java-internal-tooling team. For now, you _**DO NOT**_ want this PR to be merged. You simply want to collect all feedback, address it, push any changes _back_ to your branch at which point someone will approve your PR. At this point you're ready to raise a PR back in the upstream project!
+### Raising the PR
+1. Raise a PR in the fork to solicit internal feedback. You can tag the @blackbaud/java-internal-tooling team. For now, you _**DO NOT**_ want this PR to be merged. You simply want to collect all feedback, address it, push any changes _back_ to your branch at which point someone will approve your PR. At this point you're ready to raise a PR back in the upstream project!
 For anyone reviewing PRs in this fork... _**DO NOT**_ merge the PR!!! If the code submitted meets our internal quality standards and you believe it's ready to be contributed back to Microsoft's own library, simply approve it.
 
-4. Now that your branch has been approved, you can raise a PR against the upstream for Microsoft to review/merge.
+2. Now that your branch has been approved, you can raise a PR against the upstream for Microsoft to review/merge.
 ```
 cd directory/where/you/cloned/microsoft/spring-data-cosmosdb
 git fetch blackbaud
 git checkout <branch that was approved>
 git push
 ```
-5. ??? 
-6. Profit
+3. ??? 
+4. Profit
