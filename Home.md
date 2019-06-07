@@ -38,3 +38,17 @@ git push
 ```
 3. Open up a pull request in https://github.com/microsoft/spring-data-cosmosdb 
 4. Profit
+
+# So you want to run the project's integration tests
+NOTE: There is very likely a better way to do this, using command line switches and what-not.  This was quick and easy for someone who's not familiar with maven - if someone gets annoyed with having to update this stuff, please update this doc to a better method.
+
+1. Comment out everything in the setup target in build.xml
+2. Update Constants and TestConstants, setting DEFAULT_REQUEST_UNIT = "400" (optional but will cost 10x less than default)
+3. Update src/test/application.properties, set
+```
+cosmosdb.database=testdb-<username> (this is optional but if not set, will result in a new database + set of collections being created on every test run (so $$$).
+cosmosdb.uri=<...> - i use https://common-cosmos.documents.azure.com:443/
+cosmosdb.key=<...> found in the portal
+cosmosdb.connection-string=<..> you shouldn't need both the uri and key but at least at one point, some things used one and some another
+```
+`mvn -P integration-test-azure clean verify`
