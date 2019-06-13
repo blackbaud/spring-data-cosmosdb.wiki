@@ -38,7 +38,12 @@ git push
 ```
 3. Open up a pull request in https://github.com/microsoft/spring-data-cosmosdb 
 4. Profit
-
+## PR Reviewer Checklist
+* Run unit tests `mvn clean test`
+* Run integration tests (see below)
+* Once all feedback on PR is resolved
+** Approve and close PR, but do not merte
+** Have person who opened PR, open the PR at https://github.com/microsoft/spring-data-cosmosdb
 ## So you want to run the project's integration tests
 NOTE: There is very likely a better way to do this, using command line switches and what-not.  This was quick and easy for someone who's not familiar with maven - if someone gets annoyed with having to update this stuff, please update this doc to a better method.
 
