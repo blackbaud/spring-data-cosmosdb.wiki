@@ -34,7 +34,7 @@ For anyone reviewing PRs in this fork... _**DO NOT**_ merge the PR!!! If the cod
 cd directory/where/you/cloned/microsoft/spring-data-cosmosdb
 git fetch blackbaud
 git checkout <branch that was approved>
-git push
+git push origin <branch that was approved>
 ```
 3. Open up a pull request in https://github.com/microsoft/spring-data-cosmosdb 
 4. Profit
