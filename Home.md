@@ -36,7 +36,7 @@ git fetch blackbaud
 git checkout <branch that was approved>
 git push origin <branch that was approved>
 ```
-3. Open up a pull request in https://github.com/microsoft/spring-data-cosmosdb 
+3. Open up a pull request in https://github.com/microsoft/spring-data-cosmosdb. As part of this, you will be required to sign a CLA agreement. A github bot should automatically post in a comment on your PR linking you to said agreement, which you can then sign.
 4. Profit
 ## PR Reviewer Checklist
 * Run unit tests `mvn clean test`
